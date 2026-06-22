@@ -1,2 +1,14 @@
+# API Keys
 **/.api-key1
 **/.api-key2
+
+# Gradle
+**/.gradle/
+**/build/
+**/out/
+
+# Logs
+**/*.log
+
+# OS
+**/.DS_Store
