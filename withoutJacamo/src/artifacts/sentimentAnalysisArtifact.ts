@@ -4,7 +4,7 @@ import { Tweet } from "../types/Tweet"
 export type Sentiment = "positive" | "negative" | "neutral"
 
 const ai = new GoogleGenAI({
-  apiKey: "AIzaSyCVs0KfNCBGgmuRFPB4T4lH0m3nmaz2USs",
+  apiKey: "NONE",
 })
 
 export class SentimentAnalysisArtifact {

@@ -37,7 +37,7 @@ export class TweetCollectorArtifact {
 
       const tweetResponse = await axios.get(USER_TWEETS_URL, {
         headers: {
-          "X-API-Key": "new1_e0696b0f122e4620ab8e270d6e6fa36f"
+          "X-API-Key": "NONE"
         },
         params: {
           userName: username,
@@ -65,7 +65,7 @@ export class TweetCollectorArtifact {
 
         const repliesResponse = await axios.get(TWEET_REPLIES_URL_V2, {
           headers: {
-            "X-API-Key": "new1_e0696b0f122e4620ab8e270d6e6fa36f"
+            "X-API-Key": "NONE"
           },
           params: {
             tweetId: tweet.id,

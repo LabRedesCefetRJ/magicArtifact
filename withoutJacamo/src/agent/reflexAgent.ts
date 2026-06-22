@@ -68,5 +68,7 @@ export class ReflexAgent {
     console.log("Positivos:", this.positiveCount)
     console.log("Negativos:", this.negativeCount)
     console.log("Neutros:", this.neutralCount)
+    process.exit(0)
+    
   }
 }
