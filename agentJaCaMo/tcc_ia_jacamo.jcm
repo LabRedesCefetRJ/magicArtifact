@@ -1,0 +1,10 @@
+mas tcc_ia_jacamo {
+
+    agent bob: sample_agent.asl
+
+    workspace default {
+        artifact twitter: env.TwitterArtifact()
+        artifact sentiment: env.SentimentArtifact()
+    }
+
+}
