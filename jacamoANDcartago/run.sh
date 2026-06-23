@@ -19,6 +19,7 @@ fi
 
 
 if [ ! -f "$KEY_FILE1" ]; then
+  echo ""
   echo "First you need to create an API_KEY at: https://twitterapi.io/dashboard"
   echo "After create, please press ENTER"
   read
@@ -36,6 +37,7 @@ sed -i "s|private static final String API_KEY = \".*\";|private static final Str
 
 
 if [ ! -f "$KEY_FILE2" ]; then
+  echo ""
   echo "Second you need to create an API_KEY at: https://aistudio.google.com/api-keys"
   echo "After create, please press ENTER"
   read
