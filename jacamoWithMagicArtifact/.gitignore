@@ -16,6 +16,3 @@ artifact-runtime-ts/.env
 .vscode/
 .idea/
 
-# Secrets
-.env
-*.env
