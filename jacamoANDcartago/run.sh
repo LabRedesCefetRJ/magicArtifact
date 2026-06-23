@@ -6,7 +6,7 @@ JACAMO="/usr/bin/jacamo"
 clear
 if [[ ! -f "$JACAMO" ]] 
 then
-    echo "The computer hasn't Simualtor!"
+    echo "The computer hasn't JaCaMo!"
     echo "Installing dependencies..."
     sleep 3
     echo "deb [trusted=yes] http://packages.chon.group/ chonos main" | sudo tee /etc/apt/sources.list.d/chonos.list
@@ -14,12 +14,8 @@ then
     sudo apt install jacamo-cli
     
 else
-    echo "The computer has SimulIDE and SerialPort Emulator"
+    echo "The computer has JaCaMo"
 fi
-
-echo "Starting SimulIDE..."
-
-
 
 
 if [ ! -f "$KEY_FILE1" ]; then

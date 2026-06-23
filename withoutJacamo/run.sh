@@ -12,7 +12,6 @@ then
     sleep 3
     sudo apt install npm
     sudo npm install -g yarn
-    yarn install    
 else
     echo "The computer has YARN"
 fi
@@ -52,6 +51,7 @@ fi
 echo "Using Gemini API-KEY=$API2"
 sed -i "s|apiKey: \".*\",|apiKey: \"$API2\",|" src/artifacts/sentimentAnalysisArtifact.ts
 
+yarn install    
 yarn dev
 
 
