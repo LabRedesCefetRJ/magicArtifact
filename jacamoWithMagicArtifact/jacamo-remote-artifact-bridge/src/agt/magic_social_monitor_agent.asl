@@ -135,4 +135,5 @@ neutralCount(0).
       ?neutralCount(U);
       .print("Positivos: ", P);
       .print("Negativos: ", N);
-      .print("Neutros: ", U).
+      .print("Neutros: ", U);
+      .stopMAS.

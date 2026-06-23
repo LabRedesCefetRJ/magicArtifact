@@ -1,8 +1,22 @@
 #! /bin/bash
-#! /bin/bash
-
 KEY_FILE1=".api-key1"
 KEY_FILE2=".api-key2"
+JACAMO="/usr/bin/jacamo"
+
+clear
+if [[ ! -f "$JACAMO" ]] 
+then
+    echo "The computer hasn't JaCaMo!"
+    echo "Installing dependencies..."
+    sleep 3
+    echo "deb [trusted=yes] http://packages.chon.group/ chonos main" | sudo tee /etc/apt/sources.list.d/chonos.list
+    sudo apt update
+    sudo apt install jacamo-cli
+    
+else
+    echo "The computer has JaCaMo"
+fi
+
 
 if [ ! -f "$KEY_FILE1" ]; then
   echo "First you need to create an API_KEY at: https://twitterapi.io/dashboard"

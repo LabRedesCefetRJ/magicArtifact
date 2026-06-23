@@ -16,6 +16,7 @@ async function main() {
   const agent = new ReflexAgent()
 
   await agent.run("LulaOficial")
+  process.exit(0)
 }
 
 main()
