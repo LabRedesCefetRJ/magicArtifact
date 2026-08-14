@@ -1,9 +1,12 @@
 mas remote_artifact_bridge {
 
-    agent magic_social_monitor_agent
+    agent bob
 
     workspace main {
-        artifact twitter: env.MagicArtifact("localhost", 8080, "TwitterArtifact")
-        artifact sentiment: env.MagicArtifact("localhost", 8080, "SentimentArtifact")
+        artifact twitter: chon.MagicArtifact("localhost", 8080, "TwitterArtifact")
+        artifact sentiment: chon.MagicArtifact("localhost", 8080, "SentimentArtifact")
     }
+
+    uses package: magicArtifact "com.github.chon-group:MagicArtifact:+"
+
 }
